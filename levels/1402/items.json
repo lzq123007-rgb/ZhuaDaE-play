@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Goose_GDZongzi",
+    "size": [
+      0.959391,
+      0.903163,
+      1.251436
+    ],
+    "triangles": 3492
+  },
+  {
+    "name": "Goose_GDDragonBoat",
+    "size": [
+      1.741637,
+      0.952022,
+      1.699705
+    ],
+    "triangles": 3358
+  },
+  {
+    "name": "Goose_SDPancake",
+    "size": [
+      1.713611,
+      1.006946,
+      1.669366
+    ],
+    "triangles": 2040
+  },
+  {
+    "name": "Goose_SDTaishanStone",
+    "size": [
+      1.757524,
+      1.913119,
+      2.094817
+    ],
+    "triangles": 3468
+  },
+  {
+    "name": "GDLionSculpture",
+    "size": [
+      0.873117,
+      0.893768,
+      0.942477
+    ],
+    "triangles": 1542
+  },
+  {
+    "name": "GDBaoZaiRice",
+    "size": [
+      2.066861,
+      1.481451,
+      1.520608
+    ],
+    "triangles": 978
+  },
+  {
+    "name": "GDHerbalTea",
+    "size": [
+      0.602821,
+      1.222948,
+      1.749757
+    ],
+    "triangles": 528
+  },
+  {
+    "name": "GDTowerSculp",
+    "size": [
+      0.777501,
+      1.537559,
+      1.566891
+    ],
+    "triangles": 1990
+  },
+  {
+    "name": "GDRoastGoose",
+    "size": [
+      1.330507,
+      1.320428,
+      2.47243
+    ],
+    "triangles": 1726
+  },
+  {
+    "name": "GDDumplings",
+    "size": [
+      1.588929,
+      1.424514,
+      1.377249
+    ],
+    "triangles": 1224
+  },
+  {
+    "name": "GDShuangpinai",
+    "size": [
+      1.016887,
+      0.891829,
+      0.83969
+    ],
+    "triangles": 1614
+  },
+  {
+    "name": "GDShaoMai",
+    "size": [
+      1.467829,
+      1.244496,
+      1.386046
+    ],
+    "triangles": 1600
+  },
+  {
+    "name": "GDSausage",
+    "size": [
+      0.583412,
+      0.540699,
+      2.036294
+    ],
+    "triangles": 240
+  },
+  {
+    "name": "GDPineappleBun",
+    "size": [
+      1.570112,
+      1.213146,
+      1.294445
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "GDPork",
+    "size": [
+      0.650725,
+      0.547198,
+      0.917953
+    ],
+    "triangles": 392
+  },
+  {
+    "name": "GDRoastPig",
+    "size": [
+      2.522259,
+      2.35683,
+      2.604306
+    ],
+    "triangles": 1926
+  },
+  {
+    "name": "GDWhiteChicken",
+    "size": [
+      1.98664,
+      1.826572,
+      1.621539
+    ],
+    "triangles": 1826
+  },
+  {
+    "name": "GDChangFen",
+    "size": [
+      1.820317,
+      0.902505,
+      1.628455
+    ],
+    "triangles": 1959
+  },
+  {
+    "name": "SDSteamedBread",
+    "size": [
+      1.629317,
+      1.405847,
+      1.602966
+    ],
+    "triangles": 800
+  },
+  {
+    "name": "SDFlowerCake",
+    "size": [
+      2.347753,
+      2.178501,
+      2.200268
+    ],
+    "triangles": 2042
+  },
+  {
+    "name": "SDLubanLock",
+    "size": [
+      1.387326,
+      1.479127,
+      1.504397
+    ],
+    "triangles": 72
+  },
+  {
+    "name": "SDWuYueFeng",
+    "size": [
+      1.259898,
+      1.481197,
+      1.527322
+    ],
+    "triangles": 2024
+  },
+  {
+    "name": "SDKite",
+    "size": [
+      2.140482,
+      0.116214,
+      2.134149
+    ],
+    "triangles": 812
+  },
+  {
+    "name": "SDSourCarp",
+    "size": [
+      2.046439,
+      1.459003,
+      1.602536
+    ],
+    "triangles": 1584
+  },
+  {
+    "name": "SDSpringOnion",
+    "size": [
+      0.812305,
+      1.383999,
+      3.977899
+    ],
+    "triangles": 1340
+  },
+  {
+    "name": "SDPorkBelly",
+    "size": [
+      2.411743,
+      0.473676,
+      0.831899
+    ],
+    "triangles": 1176
+  },
+  {
+    "name": "SDRuShanOyster",
+    "size": [
+      0.711568,
+      0.502749,
+      1.397467
+    ],
+    "triangles": 1404
+  },
+  {
+    "name": "SDMudTiger",
+    "size": [
+      1.324344,
+      1.333005,
+      1.451242
+    ],
+    "triangles": 1606
+  },
+  {
+    "name": "SDLiaozaiBook",
+    "size": [
+      1.295054,
+      0.42342,
+      1.733024
+    ],
+    "triangles": 12
+  },
+  {
+    "name": "SDTuanFan",
+    "size": [
+      1.569075,
+      0.358402,
+      2.297333
+    ],
+    "triangles": 1884
+  },
+  {
+    "name": "SDFoldingFan",
+    "size": [
+      2.593344,
+      0.11232,
+      1.450782
+    ],
+    "triangles": 1718
+  },
+  {
+    "name": "SDBambooSlips",
+    "size": [
+      1.327292,
+      0.82216,
+      1.889804
+    ],
+    "triangles": 1042
+  }
+]

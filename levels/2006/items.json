@@ -1,0 +1,209 @@
+[
+  {
+    "name": "Goose_Tomato",
+    "size": [
+      0.392947,
+      0.337537,
+      0.50683
+    ],
+    "triangles": 2248
+  },
+  {
+    "name": "Goose_SteelCup",
+    "size": [
+      0.492233,
+      0.422056,
+      0.549066
+    ],
+    "triangles": 2562
+  },
+  {
+    "name": "Goose_Farmer",
+    "size": [
+      0.62121,
+      0.503657,
+      0.832393
+    ],
+    "triangles": 2336
+  },
+  {
+    "name": "Goose_Watermelon",
+    "size": [
+      0.744772,
+      0.544862,
+      0.943801
+    ],
+    "triangles": 2723
+  },
+  {
+    "name": "Carrot",
+    "size": [
+      0.199491,
+      0.138539,
+      0.507534
+    ],
+    "triangles": 432
+  },
+  {
+    "name": "Apple",
+    "size": [
+      0.341039,
+      0.312283,
+      0.334695
+    ],
+    "triangles": 510
+  },
+  {
+    "name": "Potato",
+    "size": [
+      0.296916,
+      0.271411,
+      0.655451
+    ],
+    "triangles": 523
+  },
+  {
+    "name": "PepperFresh",
+    "size": [
+      0.687599,
+      0.098189,
+      0.234603
+    ],
+    "triangles": 238
+  },
+  {
+    "name": "Corn",
+    "size": [
+      0.461215,
+      0.175284,
+      0.592435
+    ],
+    "triangles": 1043
+  },
+  {
+    "name": "CS_Garlic",
+    "size": [
+      0.309914,
+      0.331674,
+      0.332094
+    ],
+    "triangles": 932
+  },
+  {
+    "name": "SpinningTop",
+    "size": [
+      0.297057,
+      0.377405,
+      0.454341
+    ],
+    "triangles": 888
+  },
+  {
+    "name": "Sausage",
+    "size": [
+      0.456077,
+      0.107704,
+      0.226355
+    ],
+    "triangles": 612
+  },
+  {
+    "name": "ThermosBottle",
+    "size": [
+      0.476987,
+      0.614608,
+      0.86888
+    ],
+    "triangles": 1526
+  },
+  {
+    "name": "ChinaBowl",
+    "size": [
+      0.485065,
+      0.468174,
+      0.337669
+    ],
+    "triangles": 1000
+  },
+  {
+    "name": "SaltedEgg",
+    "size": [
+      0.215029,
+      0.223946,
+      0.273411
+    ],
+    "triangles": 180
+  },
+  {
+    "name": "Fan",
+    "size": [
+      0.682013,
+      0.063756,
+      0.896668
+    ],
+    "triangles": 838
+  },
+  {
+    "name": "WindOilBottle",
+    "size": [
+      0.250611,
+      0.073024,
+      0.418208
+    ],
+    "triangles": 1608
+  },
+  {
+    "name": "Orange",
+    "size": [
+      0.292029,
+      0.273059,
+      0.270944
+    ],
+    "triangles": 480
+  },
+  {
+    "name": "Flashlight2",
+    "size": [
+      0.465782,
+      0.403481,
+      0.549434
+    ],
+    "triangles": 1356
+  },
+  {
+    "name": "WatermelonHalf",
+    "size": [
+      0.508589,
+      0.466398,
+      0.447405
+    ],
+    "triangles": 540
+  },
+  {
+    "name": "WoodHand",
+    "size": [
+      0.227679,
+      0.114478,
+      0.93501
+    ],
+    "triangles": 1156
+  },
+  {
+    "name": "WatermelonSlice",
+    "size": [
+      0.360007,
+      0.365066,
+      0.317837
+    ],
+    "triangles": 900
+  },
+  {
+    "name": "Goose_YQZiZaiShui",
+    "size": [
+      0.598835,
+      0.300476,
+      0.591302
+    ],
+    "triangles": 4122
+  }
+]

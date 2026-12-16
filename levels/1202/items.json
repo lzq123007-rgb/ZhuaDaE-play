@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Goose_GoBasket",
+    "size": [
+      1.928286,
+      1.677665,
+      2.32297
+    ],
+    "triangles": 2632
+  },
+  {
+    "name": "Goose_BilliardB8",
+    "size": [
+      1.375315,
+      1.087547,
+      1.773905
+    ],
+    "triangles": 2648
+  },
+  {
+    "name": "Goose_PlasticHouseRed",
+    "size": [
+      1.146096,
+      0.883301,
+      1.478254
+    ],
+    "triangles": 1838
+  },
+  {
+    "name": "Goose_MahjongYiTong",
+    "size": [
+      1.50623,
+      0.95345,
+      1.900612
+    ],
+    "triangles": 1884
+  },
+  {
+    "name": "Bowling",
+    "size": [
+      1.642593,
+      1.682983,
+      1.684245
+    ],
+    "triangles": 992
+  },
+  {
+    "name": "GoPieceWhite",
+    "size": [
+      0.719974,
+      0.328595,
+      0.680381
+    ],
+    "triangles": 960
+  },
+  {
+    "name": "GoPieceBlack",
+    "size": [
+      0.719974,
+      0.328595,
+      0.680381
+    ],
+    "triangles": 960
+  },
+  {
+    "name": "Dart",
+    "size": [
+      1.425092,
+      0.468834,
+      1.698324
+    ],
+    "triangles": 824
+  },
+  {
+    "name": "MilitaryChessWhite",
+    "size": [
+      1.116809,
+      1.110836,
+      1.014733
+    ],
+    "triangles": 108
+  },
+  {
+    "name": "MilitaryChessBack",
+    "size": [
+      1.14632,
+      1.162818,
+      1.063009
+    ],
+    "triangles": 252
+  },
+  {
+    "name": "BilliardY1",
+    "size": [
+      1.111297,
+      1.111297,
+      1.111297
+    ],
+    "triangles": 1104
+  },
+  {
+    "name": "BilliardR11",
+    "size": [
+      1.111298,
+      1.11127,
+      1.11127
+    ],
+    "triangles": 1104
+  },
+  {
+    "name": "FlyingChess",
+    "size": [
+      0.791713,
+      0.622605,
+      0.680377
+    ],
+    "triangles": 224
+  },
+  {
+    "name": "PlasticHouseGreen",
+    "size": [
+      0.875588,
+      0.788372,
+      0.770014
+    ],
+    "triangles": 294
+  },
+  {
+    "name": "MetalToyCar",
+    "size": [
+      1.375027,
+      1.395372,
+      1.063374
+    ],
+    "triangles": 1044
+  },
+  {
+    "name": "ChessShuai",
+    "size": [
+      1.067459,
+      0.644423,
+      1.106316
+    ],
+    "triangles": 432
+  },
+  {
+    "name": "ChessJiang",
+    "size": [
+      1.069264,
+      0.637501,
+      1.106315
+    ],
+    "triangles": 432
+  },
+  {
+    "name": "ChessWQueen",
+    "size": [
+      0.618436,
+      0.896455,
+      1.464276
+    ],
+    "triangles": 1292
+  },
+  {
+    "name": "ChessBCannon",
+    "size": [
+      0.657464,
+      0.83218,
+      1.090514
+    ],
+    "triangles": 1168
+  },
+  {
+    "name": "ChineseChessBoard",
+    "size": [
+      2.4,
+      1.158704,
+      2.165498
+    ],
+    "triangles": 132
+  },
+  {
+    "name": "CheckerRed",
+    "size": [
+      0.503384,
+      0.785197,
+      0.842434
+    ],
+    "triangles": 920
+  },
+  {
+    "name": "CheckerYellow",
+    "size": [
+      0.503384,
+      0.785197,
+      0.842434
+    ],
+    "triangles": 920
+  },
+  {
+    "name": "MahjongRedZhong",
+    "size": [
+      1.150147,
+      1.62945,
+      1.669531
+    ],
+    "triangles": 362
+  },
+  {
+    "name": "MahjongWuTiao",
+    "size": [
+      1.150147,
+      1.62945,
+      1.674412
+    ],
+    "triangles": 340
+  },
+  {
+    "name": "MahjongBaWan",
+    "size": [
+      1.150147,
+      1.62945,
+      1.674412
+    ],
+    "triangles": 340
+  },
+  {
+    "name": "MahjongFa",
+    "size": [
+      1.236438,
+      1.461841,
+      1.690091
+    ],
+    "triangles": 340
+  },
+  {
+    "name": "MahjongYaoJi",
+    "size": [
+      0.958456,
+      1.357875,
+      1.395344
+    ],
+    "triangles": 340
+  },
+  {
+    "name": "CeramicMarbleRed",
+    "size": [
+      0.580603,
+      0.580969,
+      0.579958
+    ],
+    "triangles": 480
+  },
+  {
+    "name": "ToyMoney500K",
+    "size": [
+      1.785777,
+      0.012894,
+      0.77728
+    ],
+    "triangles": 12
+  },
+  {
+    "name": "BowlingPin",
+    "size": [
+      0.739152,
+      1.26773,
+      2.077987
+    ],
+    "triangles": 798
+  },
+  {
+    "name": "GameMachine",
+    "size": [
+      0.965427,
+      0.643456,
+      2.276051
+    ],
+    "triangles": 1476
+  },
+  {
+    "name": "ToyMoney1M",
+    "size": [
+      2.296,
+      0.016579,
+      0.99936
+    ],
+    "triangles": 12
+  }
+]

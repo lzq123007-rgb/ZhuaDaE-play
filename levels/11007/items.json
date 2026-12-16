@@ -1,0 +1,209 @@
+[
+  {
+    "name": "Goose_Cabbage",
+    "size": [
+      1.689426,
+      1.631275,
+      2.111791
+    ],
+    "triangles": 2056
+  },
+  {
+    "name": "Goose_Onion",
+    "size": [
+      1.676663,
+      1.783127,
+      1.900612
+    ],
+    "triangles": 2174
+  },
+  {
+    "name": "Goose_Pumpkin",
+    "size": [
+      2.28778,
+      2.289758,
+      2.53415
+    ],
+    "triangles": 2992
+  },
+  {
+    "name": "Goose_jituiMushroom",
+    "size": [
+      1.492704,
+      0.836046,
+      1.478254
+    ],
+    "triangles": 2230
+  },
+  {
+    "name": "WinterMelon",
+    "size": [
+      1.248889,
+      1.229879,
+      2.822816
+    ],
+    "triangles": 1000
+  },
+  {
+    "name": "Yam",
+    "size": [
+      1.570498,
+      1.258425,
+      2.3359
+    ],
+    "triangles": 648
+  },
+  {
+    "name": "BellPepper",
+    "size": [
+      1.11719,
+      1.231719,
+      1.206631
+    ],
+    "triangles": 2624
+  },
+  {
+    "name": "Ginger",
+    "size": [
+      1.43923,
+      0.64471,
+      1.467485
+    ],
+    "triangles": 1196
+  },
+  {
+    "name": "BitterGourd",
+    "size": [
+      2.310142,
+      0.676026,
+      2.385582
+    ],
+    "triangles": 476
+  },
+  {
+    "name": "SnowPeas",
+    "size": [
+      1.463091,
+      0.091898,
+      1.686809
+    ],
+    "triangles": 540
+  },
+  {
+    "name": "LotusRoot",
+    "size": [
+      1.444365,
+      1.391451,
+      2.253309
+    ],
+    "triangles": 1016
+  },
+  {
+    "name": "WhiteMushroom",
+    "size": [
+      0.933039,
+      0.934026,
+      0.854896
+    ],
+    "triangles": 500
+  },
+  {
+    "name": "Broccoli",
+    "size": [
+      1.044418,
+      1.021929,
+      1.264459
+    ],
+    "triangles": 468
+  },
+  {
+    "name": "HornedMelon",
+    "size": [
+      1.322504,
+      0.830441,
+      2.147642
+    ],
+    "triangles": 1000
+  },
+  {
+    "name": "Leek",
+    "size": [
+      2.017864,
+      0.419699,
+      3.325053
+    ],
+    "triangles": 1143
+  },
+  {
+    "name": "BigCabbage",
+    "size": [
+      1.604749,
+      1.983687,
+      2.428316
+    ],
+    "triangles": 694
+  },
+  {
+    "name": "WhiteCarrot",
+    "size": [
+      2.031744,
+      0.712151,
+      3.242529
+    ],
+    "triangles": 1352
+  },
+  {
+    "name": "Eggplant_WetMarket",
+    "size": [
+      1.981267,
+      1.123163,
+      2.311276
+    ],
+    "triangles": 854
+  },
+  {
+    "name": "Corn_WetMarket",
+    "size": [
+      1.537382,
+      0.584281,
+      1.974785
+    ],
+    "triangles": 1043
+  },
+  {
+    "name": "Carrot_WetMarket",
+    "size": [
+      0.797966,
+      0.554156,
+      2.030134
+    ],
+    "triangles": 432
+  },
+  {
+    "name": "Tomato_WetMarket",
+    "size": [
+      1.299965,
+      1.207861,
+      1.098357
+    ],
+    "triangles": 382
+  },
+  {
+    "name": "Potato_WetMarket",
+    "size": [
+      1.357558,
+      1.085926,
+      1.22116
+    ],
+    "triangles": 384
+  },
+  {
+    "name": "Goose_GreatWallJiaYuGuan",
+    "size": [
+      1.697719,
+      2.111048,
+      2.866941
+    ],
+    "triangles": 2684
+  }
+]

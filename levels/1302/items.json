@@ -1,0 +1,281 @@
+[
+  {
+    "name": "Goose_FurChili",
+    "size": [
+      1.231918,
+      0.935922,
+      1.283877
+    ],
+    "triangles": 1770
+  },
+  {
+    "name": "Goose_FurRadish",
+    "size": [
+      1.729448,
+      1.178298,
+      1.709149
+    ],
+    "triangles": 1518
+  },
+  {
+    "name": "Goose_FurWolf",
+    "size": [
+      1.953142,
+      1.693492,
+      2.822869
+    ],
+    "triangles": 1990
+  },
+  {
+    "name": "Goose_FurPanda",
+    "size": [
+      1.533175,
+      1.248655,
+      2.801913
+    ],
+    "triangles": 1994
+  },
+  {
+    "name": "ToyBear",
+    "size": [
+      2.185462,
+      1.664429,
+      2.391802
+    ],
+    "triangles": 1474
+  },
+  {
+    "name": "ToyDice",
+    "size": [
+      1.797565,
+      1.880264,
+      1.772647
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "ToyRabbit",
+    "size": [
+      1.145207,
+      1.56312,
+      1.594682
+    ],
+    "triangles": 1610
+  },
+  {
+    "name": "ToyYellowChick",
+    "size": [
+      0.760903,
+      0.665439,
+      0.632986
+    ],
+    "triangles": 1226
+  },
+  {
+    "name": "ToyDinosaur",
+    "size": [
+      1.541829,
+      1.474445,
+      2.113796
+    ],
+    "triangles": 1166
+  },
+  {
+    "name": "ToyTortoise",
+    "size": [
+      2.878342,
+      2.128171,
+      1.917204
+    ],
+    "triangles": 916
+  },
+  {
+    "name": "ToyWhale",
+    "size": [
+      3.112671,
+      2.29409,
+      1.755887
+    ],
+    "triangles": 1068
+  },
+  {
+    "name": "ToyElephant",
+    "size": [
+      2.833501,
+      2.36312,
+      2.041357
+    ],
+    "triangles": 840
+  },
+  {
+    "name": "ToyBalloonDog",
+    "size": [
+      1.449191,
+      1.099617,
+      1.728949
+    ],
+    "triangles": 1296
+  },
+  {
+    "name": "ToyStrawberry",
+    "size": [
+      1.438241,
+      1.437238,
+      2.05954
+    ],
+    "triangles": 1184
+  },
+  {
+    "name": "ToyCrocodile",
+    "size": [
+      3.023028,
+      2.134228,
+      1.868519
+    ],
+    "triangles": 2700
+  },
+  {
+    "name": "ToyScreamGoose",
+    "size": [
+      0.777413,
+      0.952135,
+      2.11382
+    ],
+    "triangles": 1528
+  },
+  {
+    "name": "ToyGiraffe",
+    "size": [
+      1.914024,
+      1.755033,
+      2.471626
+    ],
+    "triangles": 1654
+  },
+  {
+    "name": "SalaryCard",
+    "size": [
+      1.291323,
+      0.066554,
+      0.878067
+    ],
+    "triangles": 706
+  },
+  {
+    "name": "Brooch",
+    "size": [
+      0.87001,
+      0.153952,
+      0.865323
+    ],
+    "triangles": 890
+  },
+  {
+    "name": "ToyPenguin",
+    "size": [
+      1.209263,
+      1.401335,
+      1.725003
+    ],
+    "triangles": 1356
+  },
+  {
+    "name": "GoldShit",
+    "size": [
+      0.797782,
+      0.783061,
+      0.98931
+    ],
+    "triangles": 452
+  },
+  {
+    "name": "ToyBlackCat",
+    "size": [
+      1.755391,
+      1.43822,
+      1.348257
+    ],
+    "triangles": 1024
+  },
+  {
+    "name": "ToyEmoji",
+    "size": [
+      1.890347,
+      1.033131,
+      1.89059
+    ],
+    "triangles": 624
+  },
+  {
+    "name": "PhoneBox",
+    "size": [
+      0.800053,
+      1.005398,
+      1.608207
+    ],
+    "triangles": 12
+  },
+  {
+    "name": "HandbagPink",
+    "size": [
+      2.217178,
+      0.899787,
+      2.103625
+    ],
+    "triangles": 1244
+  },
+  {
+    "name": "GoldEgg",
+    "size": [
+      1.2,
+      1.2,
+      1.524726
+    ],
+    "triangles": 480
+  },
+  {
+    "name": "ToyBrick",
+    "size": [
+      1.863048,
+      1.463687,
+      1.040215
+    ],
+    "triangles": 132
+  },
+  {
+    "name": "ToyEmojiEgg",
+    "size": [
+      0.603804,
+      0.519656,
+      0.667008
+    ],
+    "triangles": 1116
+  },
+  {
+    "name": "ToyGooseKeyChain",
+    "size": [
+      0.687787,
+      0.135286,
+      1.447974
+    ],
+    "triangles": 2000
+  },
+  {
+    "name": "ToyGooseFat",
+    "size": [
+      2.236948,
+      2.497729,
+      2.422308
+    ],
+    "triangles": 1898
+  },
+  {
+    "name": "ToyCatchGoose",
+    "size": [
+      1.667688,
+      0.96222,
+      2.39118
+    ],
+    "triangles": 1772
+  }
+]

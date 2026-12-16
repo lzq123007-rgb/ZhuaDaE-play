@@ -1,0 +1,263 @@
+[
+  {
+    "name": "Goose_Peach",
+    "size": [
+      1.63728,
+      1.273198,
+      2.111791
+    ],
+    "triangles": 2556
+  },
+  {
+    "name": "Goose_Mango",
+    "size": [
+      2.24325,
+      1.346725,
+      2.53415
+    ],
+    "triangles": 2002
+  },
+  {
+    "name": "Goose_Coconut",
+    "size": [
+      2.356391,
+      2.200939,
+      2.745329
+    ],
+    "triangles": 2548
+  },
+  {
+    "name": "Goose_Pear",
+    "size": [
+      1.822774,
+      0.885043,
+      1.689433
+    ],
+    "triangles": 2646
+  },
+  {
+    "name": "Cantaloupe",
+    "size": [
+      2.216321,
+      0.8295,
+      1.135159
+    ],
+    "triangles": 252
+  },
+  {
+    "name": "CherryTomato",
+    "size": [
+      0.673628,
+      0.915261,
+      1.080831
+    ],
+    "triangles": 831
+  },
+  {
+    "name": "GreenGrape",
+    "size": [
+      0.540159,
+      0.67581,
+      0.741429
+    ],
+    "triangles": 544
+  },
+  {
+    "name": "Carambola",
+    "size": [
+      1.112859,
+      1.122119,
+      1.496077
+    ],
+    "triangles": 760
+  },
+  {
+    "name": "Persimmon",
+    "size": [
+      1.347477,
+      1.367245,
+      1.318636
+    ],
+    "triangles": 1092
+  },
+  {
+    "name": "Raspberry",
+    "size": [
+      0.844429,
+      0.852917,
+      0.915027
+    ],
+    "triangles": 1062
+  },
+  {
+    "name": "FruitOrange",
+    "size": [
+      1.414374,
+      1.290325,
+      1.40699
+    ],
+    "triangles": 920
+  },
+  {
+    "name": "PitayaPiece",
+    "size": [
+      2.121809,
+      1.13002,
+      1.899294
+    ],
+    "triangles": 128
+  },
+  {
+    "name": "Avocado",
+    "size": [
+      1.120352,
+      1.015411,
+      1.501951
+    ],
+    "triangles": 850
+  },
+  {
+    "name": "Kiwi",
+    "size": [
+      1.218305,
+      1.175082,
+      1.14811
+    ],
+    "triangles": 958
+  },
+  {
+    "name": "Pomegranate",
+    "size": [
+      1.666831,
+      1.692581,
+      1.735702
+    ],
+    "triangles": 626
+  },
+  {
+    "name": "FruitAppleHalf",
+    "size": [
+      1.338476,
+      1.264656,
+      1.322087
+    ],
+    "triangles": 1124
+  },
+  {
+    "name": "FruitWatermelonSlice",
+    "size": [
+      2.79865,
+      2.072354,
+      2.235405
+    ],
+    "triangles": 148
+  },
+  {
+    "name": "FruitTomato",
+    "size": [
+      1.44701,
+      1.69172,
+      1.401609
+    ],
+    "triangles": 1067
+  },
+  {
+    "name": "Cherries",
+    "size": [
+      0.886632,
+      0.928879,
+      1.143499
+    ],
+    "triangles": 680
+  },
+  {
+    "name": "FruitBanana",
+    "size": [
+      2.197176,
+      0.715008,
+      2.420744
+    ],
+    "triangles": 676
+  },
+  {
+    "name": "RedGrapes",
+    "size": [
+      1.326751,
+      1.197598,
+      1.483092
+    ],
+    "triangles": 1710
+  },
+  {
+    "name": "Strawberry",
+    "size": [
+      0.93689,
+      0.992125,
+      1.34845
+    ],
+    "triangles": 1060
+  },
+  {
+    "name": "MangosteenHalf",
+    "size": [
+      1.299309,
+      1.09228,
+      0.973977
+    ],
+    "triangles": 1310
+  },
+  {
+    "name": "Pineapple",
+    "size": [
+      2.405898,
+      1.637524,
+      1.81572
+    ],
+    "triangles": 1179
+  },
+  {
+    "name": "Litchi",
+    "size": [
+      0.880172,
+      0.830006,
+      0.920576
+    ],
+    "triangles": 718
+  },
+  {
+    "name": "OrangeSlice",
+    "size": [
+      1.153164,
+      0.499649,
+      0.704731
+    ],
+    "triangles": 260
+  },
+  {
+    "name": "GreenLimeSlice",
+    "size": [
+      1.588955,
+      0.864552,
+      1.475276
+    ],
+    "triangles": 912
+  },
+  {
+    "name": "BananaChip",
+    "size": [
+      0.730134,
+      0.505768,
+      0.758504
+    ],
+    "triangles": 336
+  },
+  {
+    "name": "Blueberry",
+    "size": [
+      0.830194,
+      0.737717,
+      0.759955
+    ],
+    "triangles": 312
+  }
+]

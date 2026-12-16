@@ -1,0 +1,281 @@
+[
+  {
+    "name": "Goose_PlasticBucket",
+    "size": [
+      2.179521,
+      1.895504,
+      2.504049
+    ],
+    "triangles": 2348
+  },
+  {
+    "name": "Goose_BeachConchBlue",
+    "size": [
+      1.318029,
+      1.004713,
+      1.669366
+    ],
+    "triangles": 2538
+  },
+  {
+    "name": "Goose_SeaUrchin",
+    "size": [
+      1.597344,
+      1.579856,
+      1.460695
+    ],
+    "triangles": 3276
+  },
+  {
+    "name": "Goose_BeachPearl",
+    "size": [
+      0.83277,
+      0.694925,
+      1.085088
+    ],
+    "triangles": 2312
+  },
+  {
+    "name": "Starfish2",
+    "size": [
+      1.653333,
+      0.420054,
+      1.598133
+    ],
+    "triangles": 1188
+  },
+  {
+    "name": "Starfish3",
+    "size": [
+      1.39644,
+      0.202417,
+      1.337751
+    ],
+    "triangles": 712
+  },
+  {
+    "name": "ScallopPurple",
+    "size": [
+      0.762194,
+      0.308622,
+      0.706784
+    ],
+    "triangles": 1148
+  },
+  {
+    "name": "RazorFish",
+    "size": [
+      1.027856,
+      0.26899,
+      1.968181
+    ],
+    "triangles": 838
+  },
+  {
+    "name": "BeachConch1",
+    "size": [
+      2.446345,
+      1.306066,
+      2.072802
+    ],
+    "triangles": 906
+  },
+  {
+    "name": "BeachConch3",
+    "size": [
+      0.513088,
+      0.461102,
+      0.816085
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "BeachLobster",
+    "size": [
+      2.406168,
+      0.902903,
+      2.986429
+    ],
+    "triangles": 1800
+  },
+  {
+    "name": "SeaCucumber",
+    "size": [
+      0.947615,
+      0.470995,
+      1.242746
+    ],
+    "triangles": 1816
+  },
+  {
+    "name": "SpanishMackerel",
+    "size": [
+      2.491783,
+      0.319902,
+      3.329589
+    ],
+    "triangles": 1094
+  },
+  {
+    "name": "PufferFish",
+    "size": [
+      2.094373,
+      2.033644,
+      1.773208
+    ],
+    "triangles": 1586
+  },
+  {
+    "name": "Coral",
+    "size": [
+      1.78822,
+      0.952169,
+      2.040316
+    ],
+    "triangles": 1388
+  },
+  {
+    "name": "PlasticShovel",
+    "size": [
+      1.238758,
+      0.903105,
+      2.638944
+    ],
+    "triangles": 856
+  },
+  {
+    "name": "Rainshoe",
+    "size": [
+      1.526765,
+      1.222424,
+      1.301651
+    ],
+    "triangles": 890
+  },
+  {
+    "name": "DriftingBottle",
+    "size": [
+      0.732963,
+      1.118561,
+      1.501883
+    ],
+    "triangles": 1698
+  },
+  {
+    "name": "BeachConch4",
+    "size": [
+      1.060333,
+      0.924567,
+      1.478104
+    ],
+    "triangles": 1598
+  },
+  {
+    "name": "BeachPearlBlack",
+    "size": [
+      0.534065,
+      0.534558,
+      0.535141
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "CoralRed",
+    "size": [
+      1.021916,
+      0.418942,
+      1.033476
+    ],
+    "triangles": 630
+  },
+  {
+    "name": "GreenMussels",
+    "size": [
+      1.280286,
+      0.543979,
+      1.27868
+    ],
+    "triangles": 840
+  },
+  {
+    "name": "Jellyfish",
+    "size": [
+      2.40826,
+      2.374369,
+      2.582348
+    ],
+    "triangles": 1400
+  },
+  {
+    "name": "MoonShell",
+    "size": [
+      1.259725,
+      0.691421,
+      0.952017
+    ],
+    "triangles": 488
+  },
+  {
+    "name": "ScallopWhite",
+    "size": [
+      1.524389,
+      0.617244,
+      1.413569
+    ],
+    "triangles": 1148
+  },
+  {
+    "name": "Seahorse",
+    "size": [
+      0.937023,
+      0.196766,
+      1.245796
+    ],
+    "triangles": 1182
+  },
+  {
+    "name": "SpiderSnail",
+    "size": [
+      1.678295,
+      0.868258,
+      1.638574
+    ],
+    "triangles": 1766
+  },
+  {
+    "name": "TigerClam",
+    "size": [
+      0.657994,
+      0.622168,
+      0.896371
+    ],
+    "triangles": 670
+  },
+  {
+    "name": "BeachStone1",
+    "size": [
+      1.424579,
+      0.665607,
+      1.132985
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "BeachStone2",
+    "size": [
+      0.921337,
+      0.542645,
+      1.085831
+    ],
+    "triangles": 328
+  },
+  {
+    "name": "CoralYellow",
+    "size": [
+      1.444922,
+      1.011556,
+      1.616227
+    ],
+    "triangles": 1680
+  }
+]

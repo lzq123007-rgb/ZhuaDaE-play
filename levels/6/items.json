@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Goose_Cake",
+    "size": [
+      2.679474,
+      1.865084,
+      2.956508
+    ],
+    "triangles": 1866
+  },
+  {
+    "name": "Goose_Chocolate",
+    "size": [
+      1.427071,
+      1.230816,
+      1.267075
+    ],
+    "triangles": 1676
+  },
+  {
+    "name": "Goose_Dount",
+    "size": [
+      1.938972,
+      1.423262,
+      2.111791
+    ],
+    "triangles": 1960
+  },
+  {
+    "name": "Goose_Macaroon",
+    "size": [
+      1.226235,
+      1.265407,
+      1.478254
+    ],
+    "triangles": 2536
+  },
+  {
+    "name": "Cake1",
+    "size": [
+      2.326583,
+      1.888311,
+      1.882548
+    ],
+    "triangles": 396
+  },
+  {
+    "name": "Candy3",
+    "size": [
+      1.594076,
+      0.328376,
+      3.163742
+    ],
+    "triangles": 160
+  },
+  {
+    "name": "CupCake2",
+    "size": [
+      1.246923,
+      1.222659,
+      1.386732
+    ],
+    "triangles": 1042
+  },
+  {
+    "name": "Chocolate",
+    "size": [
+      2.413198,
+      0.365661,
+      3.212073
+    ],
+    "triangles": 1304
+  },
+  {
+    "name": "Cookie1",
+    "size": [
+      1.370399,
+      0.11736,
+      1.655292
+    ],
+    "triangles": 236
+  },
+  {
+    "name": "Cookie3",
+    "size": [
+      1.188218,
+      0.12714,
+      1.357081
+    ],
+    "triangles": 304
+  },
+  {
+    "name": "CupCake1",
+    "size": [
+      1.496307,
+      1.474643,
+      1.677221
+    ],
+    "triangles": 1056
+  },
+  {
+    "name": "Dount1",
+    "size": [
+      1.776678,
+      0.891944,
+      1.663917
+    ],
+    "triangles": 416
+  },
+  {
+    "name": "Lollipop1",
+    "size": [
+      0.633794,
+      1.171745,
+      1.84156
+    ],
+    "triangles": 738
+  },
+  {
+    "name": "Lollipop2",
+    "size": [
+      0.669891,
+      1.323962,
+      1.767014
+    ],
+    "triangles": 762
+  },
+  {
+    "name": "Macaron1",
+    "size": [
+      1.004866,
+      1.038772,
+      0.756827
+    ],
+    "triangles": 992
+  },
+  {
+    "name": "Pudding",
+    "size": [
+      1.592806,
+      1.623416,
+      1.305238
+    ],
+    "triangles": 1122
+  },
+  {
+    "name": "PuddingRed",
+    "size": [
+      1.41586,
+      1.472347,
+      1.503491
+    ],
+    "triangles": 588
+  },
+  {
+    "name": "ToonIceCream",
+    "size": [
+      1.487395,
+      1.345053,
+      3.700793
+    ],
+    "triangles": 1379
+  },
+  {
+    "name": "ToonPopsicle1",
+    "size": [
+      0.849536,
+      0.365399,
+      2.219147
+    ],
+    "triangles": 1080
+  },
+  {
+    "name": "ToonPopsicle2",
+    "size": [
+      0.804748,
+      0.330986,
+      2.139297
+    ],
+    "triangles": 510
+  },
+  {
+    "name": "ToonPopsicle3",
+    "size": [
+      0.861349,
+      0.864518,
+      2.694606
+    ],
+    "triangles": 510
+  }
+]

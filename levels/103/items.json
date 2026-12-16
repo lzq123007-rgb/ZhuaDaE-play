@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Goose_JadeBracelet",
+    "size": [
+      0.81864,
+      0.485244,
+      1.06991
+    ],
+    "triangles": 2312
+  },
+  {
+    "name": "Goose_JadeStone",
+    "size": [
+      0.81507,
+      0.724124,
+      0.962206
+    ],
+    "triangles": 2034
+  },
+  {
+    "name": "Goose_JadeBeads",
+    "size": [
+      0.982368,
+      0.672515,
+      1.267075
+    ],
+    "triangles": 2674
+  },
+  {
+    "name": "Goose_JadeBottle",
+    "size": [
+      1.346416,
+      1.145388,
+      1.478254
+    ],
+    "triangles": 2948
+  },
+  {
+    "name": "JadeBracelet1",
+    "size": [
+      0.837489,
+      0.620281,
+      0.682469
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "JadeBracelet3",
+    "size": [
+      0.868687,
+      0.7093,
+      0.712568
+    ],
+    "triangles": 998
+  },
+  {
+    "name": "JadeBuddha",
+    "size": [
+      0.942576,
+      0.597284,
+      1.062235
+    ],
+    "triangles": 786
+  },
+  {
+    "name": "JadeCalabash2",
+    "size": [
+      0.782963,
+      0.774077,
+      1.234165
+    ],
+    "triangles": 1084
+  },
+  {
+    "name": "JadeCarp",
+    "size": [
+      0.963156,
+      0.769584,
+      1.256483
+    ],
+    "triangles": 1058
+  },
+  {
+    "name": "JadePeanut",
+    "size": [
+      0.686746,
+      0.360491,
+      0.669178
+    ],
+    "triangles": 654
+  },
+  {
+    "name": "JadeRing2",
+    "size": [
+      0.451389,
+      0.349981,
+      0.509798
+    ],
+    "triangles": 978
+  },
+  {
+    "name": "JadeRock2",
+    "size": [
+      0.870871,
+      0.74598,
+      0.73455
+    ],
+    "triangles": 710
+  },
+  {
+    "name": "JadeRuyi",
+    "size": [
+      0.837039,
+      0.410136,
+      1.030571
+    ],
+    "triangles": 1030
+  },
+  {
+    "name": "JadeSeal",
+    "size": [
+      1.035247,
+      1.22791,
+      1.310628
+    ],
+    "triangles": 1214
+  },
+  {
+    "name": "JadeTalisman",
+    "size": [
+      0.657858,
+      0.376809,
+      0.538076
+    ],
+    "triangles": 418
+  },
+  {
+    "name": "JadeTiger",
+    "size": [
+      1.279387,
+      0.208177,
+      0.617987
+    ],
+    "triangles": 1072
+  },
+  {
+    "name": "JadeTrigger",
+    "size": [
+      0.501625,
+      0.607199,
+      0.618215
+    ],
+    "triangles": 672
+  },
+  {
+    "name": "GoldCoin",
+    "size": [
+      0.605377,
+      0.324824,
+      0.559675
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "GoldRing",
+    "size": [
+      0.566542,
+      0.519572,
+      0.503361
+    ],
+    "triangles": 1200
+  },
+  {
+    "name": "GoldChime",
+    "size": [
+      0.623733,
+      0.622044,
+      0.904769
+    ],
+    "triangles": 1437
+  },
+  {
+    "name": "JadeChime",
+    "size": [
+      0.907248,
+      0.904792,
+      1.316028
+    ],
+    "triangles": 1437
+  },
+  {
+    "name": "JadeRing1",
+    "size": [
+      0.549123,
+      0.469619,
+      0.666119
+    ],
+    "triangles": 1002
+  }
+]

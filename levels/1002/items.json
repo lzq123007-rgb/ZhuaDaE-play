@@ -1,0 +1,263 @@
+[
+  {
+    "name": "Goose_Banknote",
+    "size": [
+      2.517686,
+      1.496523,
+      2.53415
+    ],
+    "triangles": 3524
+  },
+  {
+    "name": "Goose_Agate",
+    "size": [
+      1.964736,
+      1.587465,
+      2.53415
+    ],
+    "triangles": 2312
+  },
+  {
+    "name": "Goose_GoldIngot",
+    "size": [
+      1.938356,
+      1.353458,
+      2.111791
+    ],
+    "triangles": 2664
+  },
+  {
+    "name": "Goose_GoldBracelet",
+    "size": [
+      1.63728,
+      1.090095,
+      2.111791
+    ],
+    "triangles": 2330
+  },
+  {
+    "name": "RolexWatch1",
+    "size": [
+      1.198055,
+      1.261599,
+      1.494877
+    ],
+    "triangles": 876
+  },
+  {
+    "name": "RolexWatch2",
+    "size": [
+      1.339546,
+      1.420466,
+      1.698115
+    ],
+    "triangles": 770
+  },
+  {
+    "name": "RCarKey",
+    "size": [
+      1.105633,
+      1.297567,
+      1.658136
+    ],
+    "triangles": 552
+  },
+  {
+    "name": "BCarKey",
+    "size": [
+      1.70592,
+      0.638088,
+      0.910508
+    ],
+    "triangles": 798
+  },
+  {
+    "name": "HouseDeed",
+    "size": [
+      1.82412,
+      0.193552,
+      2.554279
+    ],
+    "triangles": 52
+  },
+  {
+    "name": "GreenJadeRuyi",
+    "size": [
+      1.674078,
+      0.820271,
+      2.061142
+    ],
+    "triangles": 1030
+  },
+  {
+    "name": "Diamond",
+    "size": [
+      1.459083,
+      1.367573,
+      0.989874
+    ],
+    "triangles": 476
+  },
+  {
+    "name": "Bullion",
+    "size": [
+      0.905038,
+      0.366524,
+      1.774591
+    ],
+    "triangles": 380
+  },
+  {
+    "name": "JadeYuBi",
+    "size": [
+      2.072953,
+      1.346314,
+      1.75595
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "Pearl",
+    "size": [
+      0.803801,
+      0.803801,
+      0.803801
+    ],
+    "triangles": 768
+  },
+  {
+    "name": "Ruby",
+    "size": [
+      1.251456,
+      0.756686,
+      1.77532
+    ],
+    "triangles": 376
+  },
+  {
+    "name": "Emerald",
+    "size": [
+      1.028044,
+      0.687337,
+      1.363356
+    ],
+    "triangles": 1614
+  },
+  {
+    "name": "Sapphire",
+    "size": [
+      1.498346,
+      0.661088,
+      1.714501
+    ],
+    "triangles": 1670
+  },
+  {
+    "name": "GoldLeaf",
+    "size": [
+      1.239487,
+      0.72111,
+      1.524739
+    ],
+    "triangles": 776
+  },
+  {
+    "name": "GoldRuyi",
+    "size": [
+      2.031582,
+      1.264226,
+      2.889718
+    ],
+    "triangles": 1336
+  },
+  {
+    "name": "NewYearGoldRing",
+    "size": [
+      0.894834,
+      0.974291,
+      0.704164
+    ],
+    "triangles": 224
+  },
+  {
+    "name": "GoldPig",
+    "size": [
+      2.575466,
+      1.963565,
+      2.185516
+    ],
+    "triangles": 2280
+  },
+  {
+    "name": "NewYearGoldCoin",
+    "size": [
+      1.125981,
+      0.29662,
+      1.129144
+    ],
+    "triangles": 140
+  },
+  {
+    "name": "BankCard",
+    "size": [
+      1.85005,
+      0.27918,
+      1.137546
+    ],
+    "triangles": 76
+  },
+  {
+    "name": "PhoneMoney",
+    "size": [
+      1.133983,
+      1.161073,
+      2.343954
+    ],
+    "triangles": 1470
+  },
+  {
+    "name": "SilverIngots",
+    "size": [
+      1.695746,
+      1.218498,
+      1.087146
+    ],
+    "triangles": 1120
+  },
+  {
+    "name": "GoldBrick",
+    "size": [
+      1.417354,
+      1.062687,
+      3.137338
+    ],
+    "triangles": 428
+  },
+  {
+    "name": "BundleBanknote",
+    "size": [
+      0.996821,
+      1.345553,
+      1.453589
+    ],
+    "triangles": 336
+  },
+  {
+    "name": "NewYearGoldBowl",
+    "size": [
+      1.896917,
+      1.870352,
+      1.113479
+    ],
+    "triangles": 1536
+  },
+  {
+    "name": "NewYearGoldCoin2",
+    "size": [
+      1.331186,
+      0.686254,
+      1.42709
+    ],
+    "triangles": 768
+  }
+]

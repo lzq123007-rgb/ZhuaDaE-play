@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Goose_Eggplant",
+    "size": [
+      1.777102,
+      0.927258,
+      1.568797
+    ],
+    "triangles": 2398
+  },
+  {
+    "name": "Goose_GreenPepper",
+    "size": [
+      0.916484,
+      0.677793,
+      1.156766
+    ],
+    "triangles": 2690
+  },
+  {
+    "name": "Goose_Pancake",
+    "size": [
+      1.826103,
+      1.417418,
+      1.873596
+    ],
+    "triangles": 2402
+  },
+  {
+    "name": "Goose_Potato",
+    "size": [
+      0.982368,
+      0.686955,
+      1.257886
+    ],
+    "triangles": 1928
+  },
+  {
+    "name": "BBQSausage",
+    "size": [
+      0.345852,
+      0.312797,
+      1.158001
+    ],
+    "triangles": 490
+  },
+  {
+    "name": "BBQSkewers1",
+    "size": [
+      0.452077,
+      0.312992,
+      1.811724
+    ],
+    "triangles": 904
+  },
+  {
+    "name": "BBQSkewers2",
+    "size": [
+      0.458422,
+      0.344668,
+      1.554325
+    ],
+    "triangles": 760
+  },
+  {
+    "name": "ChickenLeg",
+    "size": [
+      0.828712,
+      0.342457,
+      1.4945
+    ],
+    "triangles": 1007
+  },
+  {
+    "name": "BBQHotdog",
+    "size": [
+      0.550296,
+      0.274766,
+      1.218485
+    ],
+    "triangles": 832
+  },
+  {
+    "name": "FriedDumpling",
+    "size": [
+      0.769286,
+      0.273899,
+      0.409604
+    ],
+    "triangles": 568
+  },
+  {
+    "name": "GrilledCorn",
+    "size": [
+      0.474819,
+      0.655626,
+      1.495707
+    ],
+    "triangles": 513
+  },
+  {
+    "name": "GrilledFish2",
+    "size": [
+      1.58865,
+      0.231009,
+      2.394716
+    ],
+    "triangles": 560
+  },
+  {
+    "name": "PotatoSkewers",
+    "size": [
+      0.660998,
+      0.107758,
+      1.857737
+    ],
+    "triangles": 224
+  },
+  {
+    "name": "BBQMushroom",
+    "size": [
+      0.597654,
+      0.505261,
+      1.8
+    ],
+    "triangles": 660
+  },
+  {
+    "name": "RedShrimp",
+    "size": [
+      0.791159,
+      0.417852,
+      1.386426
+    ],
+    "triangles": 1295
+  },
+  {
+    "name": "Shrimp",
+    "size": [
+      0.510962,
+      0.156266,
+      0.965062
+    ],
+    "triangles": 604
+  },
+  {
+    "name": "BBQPotato",
+    "size": [
+      0.59697,
+      0.561998,
+      1.310199
+    ],
+    "triangles": 1382
+  },
+  {
+    "name": "BBQToast",
+    "size": [
+      0.938655,
+      0.117349,
+      0.966317
+    ],
+    "triangles": 220
+  },
+  {
+    "name": "Scallop",
+    "size": [
+      0.634678,
+      0.197861,
+      1.117965
+    ],
+    "triangles": 1029
+  },
+  {
+    "name": "RibsBig",
+    "size": [
+      1.981524,
+      0.393859,
+      1.404773
+    ],
+    "triangles": 762
+  },
+  {
+    "name": "RoastChicken",
+    "size": [
+      1.474734,
+      0.886585,
+      1.838235
+    ],
+    "triangles": 932
+  }
+]

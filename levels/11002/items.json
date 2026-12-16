@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Goose_BlueBottle",
+    "size": [
+      0.654912,
+      0.515274,
+      0.860727
+    ],
+    "triangles": 2258
+  },
+  {
+    "name": "Goose_Cleanser",
+    "size": [
+      0.631994,
+      0.253521,
+      0.559473
+    ],
+    "triangles": 2240
+  },
+  {
+    "name": "Goose_PinkBottle",
+    "size": [
+      0.720403,
+      0.569341,
+      0.9468
+    ],
+    "triangles": 2560
+  },
+  {
+    "name": "Goose_ShinyBox",
+    "size": [
+      0.982368,
+      0.612509,
+      1.291091
+    ],
+    "triangles": 1606
+  },
+  {
+    "name": "BlueBottle1",
+    "size": [
+      0.284729,
+      0.42763,
+      0.668436
+    ],
+    "triangles": 896
+  },
+  {
+    "name": "BlueBottle3",
+    "size": [
+      0.264036,
+      0.443205,
+      0.936653
+    ],
+    "triangles": 1004
+  },
+  {
+    "name": "Cleanser1",
+    "size": [
+      0.690704,
+      0.275906,
+      1.168788
+    ],
+    "triangles": 568
+  },
+  {
+    "name": "Cleanser2",
+    "size": [
+      0.23608,
+      0.194724,
+      1.069528
+    ],
+    "triangles": 696
+  },
+  {
+    "name": "Cleanser3",
+    "size": [
+      1.13073,
+      0.325786,
+      1.217337
+    ],
+    "triangles": 696
+  },
+  {
+    "name": "FoundationPear",
+    "size": [
+      0.8,
+      0.689909,
+      0.650165
+    ],
+    "triangles": 1020
+  },
+  {
+    "name": "Lipstick1",
+    "size": [
+      0.123333,
+      0.13117,
+      0.726049
+    ],
+    "triangles": 1032
+  },
+  {
+    "name": "LipstickPuple2",
+    "size": [
+      0.188816,
+      0.188816,
+      0.727074
+    ],
+    "triangles": 1204
+  },
+  {
+    "name": "LipstickRed3",
+    "size": [
+      0.188816,
+      0.188816,
+      0.727074
+    ],
+    "triangles": 1204
+  },
+  {
+    "name": "NailPolish1",
+    "size": [
+      0.241726,
+      0.152269,
+      0.660009
+    ],
+    "triangles": 1561
+  },
+  {
+    "name": "NailPolish2",
+    "size": [
+      0.290139,
+      0.390903,
+      0.701831
+    ],
+    "triangles": 2039
+  },
+  {
+    "name": "NailPolish3",
+    "size": [
+      0.211511,
+      0.133235,
+      0.577508
+    ],
+    "triangles": 1561
+  },
+  {
+    "name": "PencilsBlue2",
+    "size": [
+      0.307383,
+      0.10183,
+      1.146712
+    ],
+    "triangles": 754
+  },
+  {
+    "name": "Perfume1",
+    "size": [
+      0.366247,
+      0.366247,
+      0.707922
+    ],
+    "triangles": 668
+  },
+  {
+    "name": "PinkBottle1",
+    "size": [
+      0.28,
+      0.514152,
+      1.08507
+    ],
+    "triangles": 632
+  },
+  {
+    "name": "SprayBlue2",
+    "size": [
+      0.277046,
+      0.335199,
+      1.087787
+    ],
+    "triangles": 1576
+  },
+  {
+    "name": "SprayGreen1",
+    "size": [
+      0.185328,
+      0.278238,
+      1.013206
+    ],
+    "triangles": 1578
+  },
+  {
+    "name": "Goose_GreatWallCry",
+    "size": [
+      0.621645,
+      0.530955,
+      0.743404
+    ],
+    "triangles": 3036
+  }
+]

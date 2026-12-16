@@ -1,0 +1,209 @@
+[
+  {
+    "name": "Goose_ChiliSauce",
+    "size": [
+      1.729684,
+      1.09941,
+      2.100697
+    ],
+    "triangles": 3412
+  },
+  {
+    "name": "Goose_ColaCup",
+    "size": [
+      1.644975,
+      0.989469,
+      1.890627
+    ],
+    "triangles": 2574
+  },
+  {
+    "name": "Goose_Egg",
+    "size": [
+      1.146096,
+      0.831732,
+      1.462279
+    ],
+    "triangles": 1724
+  },
+  {
+    "name": "Goose_Noodles",
+    "size": [
+      1.964736,
+      1.735279,
+      2.563807
+    ],
+    "triangles": 2247
+  },
+  {
+    "name": "Banana",
+    "size": [
+      1.433616,
+      0.791908,
+      1.335572
+    ],
+    "triangles": 288
+  },
+  {
+    "name": "Bananas",
+    "size": [
+      2.092963,
+      1.593734,
+      1.596555
+    ],
+    "triangles": 1105
+  },
+  {
+    "name": "BeanPaste",
+    "size": [
+      0.977573,
+      1.413511,
+      1.709286
+    ],
+    "triangles": 1506
+  },
+  {
+    "name": "ChewingGum",
+    "size": [
+      0.39903,
+      0.833116,
+      1.216129
+    ],
+    "triangles": 140
+  },
+  {
+    "name": "CookingWine",
+    "size": [
+      0.875597,
+      1.476581,
+      2.890342
+    ],
+    "triangles": 1498
+  },
+  {
+    "name": "DishSoap",
+    "size": [
+      0.725676,
+      1.229876,
+      3.092789
+    ],
+    "triangles": 742
+  },
+  {
+    "name": "Egg2",
+    "size": [
+      0.629188,
+      0.670243,
+      0.815972
+    ],
+    "triangles": 180
+  },
+  {
+    "name": "Garlic",
+    "size": [
+      0.929743,
+      0.995021,
+      0.996283
+    ],
+    "triangles": 932
+  },
+  {
+    "name": "GlassCola",
+    "size": [
+      1.088133,
+      1.390314,
+      2.386053
+    ],
+    "triangles": 1318
+  },
+  {
+    "name": "GlassOrgan",
+    "size": [
+      1.088133,
+      1.390314,
+      2.386053
+    ],
+    "triangles": 1318
+  },
+  {
+    "name": "HamSausage1",
+    "size": [
+      0.47446,
+      0.475062,
+      1.920722
+    ],
+    "triangles": 669
+  },
+  {
+    "name": "HamSausage2",
+    "size": [
+      0.276662,
+      0.276663,
+      1.93717
+    ],
+    "triangles": 1073
+  },
+  {
+    "name": "InstantNoodles2",
+    "size": [
+      1.667354,
+      1.881003,
+      1.80518
+    ],
+    "triangles": 703
+  },
+  {
+    "name": "MosquitoCoil",
+    "size": [
+      1.567423,
+      0.034416,
+      1.468629
+    ],
+    "triangles": 982
+  },
+  {
+    "name": "SoySauce",
+    "size": [
+      0.813516,
+      1.280785,
+      2.908352
+    ],
+    "triangles": 792
+  },
+  {
+    "name": "SpicyStrips",
+    "size": [
+      1.552272,
+      0.288499,
+      1.880457
+    ],
+    "triangles": 816
+  },
+  {
+    "name": "ToyCar",
+    "size": [
+      2.333862,
+      1.503768,
+      1.628441
+    ],
+    "triangles": 1818
+  },
+  {
+    "name": "WahahaMilk",
+    "size": [
+      0.54575,
+      1.221429,
+      1.565225
+    ],
+    "triangles": 1326
+  },
+  {
+    "name": "Goose_YQAlienLitchi",
+    "size": [
+      2.383427,
+      0.989469,
+      1.890627
+    ],
+    "triangles": 3548
+  }
+]
